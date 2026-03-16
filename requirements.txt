@@ -1,0 +1,13 @@
+# Install PyTorch FIRST per https://pytorch.org (version depends on CUDA/CPU/MPS)
+# Then: pip install -r requirements.txt
+#
+# System dependency: ffmpeg binary must be installed
+#   macOS:  brew install ffmpeg
+#   Linux:  apt install ffmpeg
+
+openai-whisper==20231117
+librosa==0.10.2
+soundfile==0.12.1
+requests==2.31.0
+numpy==1.26.4
+ffmpeg-python==0.2.0

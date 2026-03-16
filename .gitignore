@@ -1,0 +1,28 @@
+# Audio files — never commit recordings
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.aac
+
+# Generated reports — kept locally
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Whisper model cache (large, auto-downloaded)
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
